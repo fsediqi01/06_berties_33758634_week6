@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Add Book</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Add a New Book</h1>
+
+  <form action="/books/bookadded" method="POST">
+    <label>
+      Book name:<br>
+      <input type="text" name="name" required>
+    </label>
+    <br><br>
+
+    <label>
+      Price (£):<br>
+      <input type="number" name="price" step="0.01" min="0" required>
+    </label>
+    <br><br>
+
+    <button type="submit">Add book</button>
+  </form>
+
+  <p><a href="/">Back to home</a></p>
+</body>
+</html>

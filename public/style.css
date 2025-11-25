@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 60%;
+  max-width: 800px;
+}
+
+table, th, td {
+  border: 1px solid #555;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+a {
+  color: #0066cc;
+}

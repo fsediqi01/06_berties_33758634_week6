@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Bargain Books</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Bargain Books (Under £20)</h1>
+
+  <% if (books.length === 0) { %>
+    <p>No bargain books available.</p>
+  <% } else { %>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Price (£)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% books.forEach(function(book) { %>
+          <tr>
+            <td><%= book.id %></td>
+            <td><%= book.name %></td>
+            <td><%= book.price %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+
+  <p><a href="/">Back to home</a></p>
+</body>
+</html>

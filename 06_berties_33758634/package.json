@@ -1,0 +1,17 @@
+{
+  "name": "06_berties_33758634_week6",
+  "version": "1.0.0",
+  "description": "Berties Books - Week 6 lab (database + basic routes)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Ahmad (33758634)",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mysql2": "^3.9.7"
+  }
+}
